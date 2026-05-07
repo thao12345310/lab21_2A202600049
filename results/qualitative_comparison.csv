@@ -1,0 +1,27 @@
+prompt,base,finetuned
+Giải thích khái niệm machine learning cho người mới bắt đầu.,"Machine learning là một kỹ thuật của trí thông minh nhân tạo, giúp máy tự học và cải thiện bằng việc tự động điều chỉnh và hoàn thiện quá trình phân tích và học tập của nó. Nó được áp dụng để giải quyết các vấn đề mà người ta không thể giải quyết bằng các thuật toán cơ bản. Machine learning bao gồm ",Machine learning là một khái niệm liên quan đến việc sử dụng máy tính để học tập và cải thiện các dự đoán dựa trên dữ liệu đã được tập hợp trước đó. Nó có thể được hiểu đơn giản là việc máy tính tự học hỏi và cải thiện khả năng dự đoán của mình thông qua việc tiếp thu dữ liệu và phân tích dữ liệu. M
+Viết đoạn code Python tính số Fibonacci thứ n.,"import math
+def fibonacci(n):
+    if n < 0:
+        print(""Input must be a positive integer"")
+    else:
+        if n == 0:
+            return 0
+        elif n == 1:
+            return 1
+        else:
+            return math.pow((1 + math.sqrt(5)) / 2, n) / math.sqrt(5)","def fibonacci(n):
+    if n == 0:
+        return 0
+    elif n == 1:
+        return 1
+    else:
+        return fibonacci(n-1) + fibonacci(n-2)
+print(fibonacci(6))"
+Liệt kê 5 nguyên tắc thiết kế UI/UX.,"1. **User-Centric Design**: The design should be focused on the user and their needs, rather than the design team's preferences. The design should prioritize usability and user experience.
+2. **Minimalism**: A design should be minimalistic, simple and clear. Avoid clutter and unnecessary elements.
+3","1. Thỏa mãn nhu cầu người dùng: UI/UX phải được thiết kế để đáp ứng nhu cầu và mong muốn của người dùng. Điều này giúp tạo ra trải nghiệm tốt nhất cho người dùng.
+2. Giảm thiểu sự phức tạp: UI/UX phải dễ hiểu và dễ sử dụng, giảm thiểu sự phức tạp và giúp người dùng có thể dễ dàng sử dụng sản phẩm.
+3"
+Tóm tắt sự khác biệt giữa LoRA và QLoRA.,"LoRA và QLoRA là hai cách tiếp cận khác nhau để cải thiện hiệu suất của mô hình máy học. LoRA (Low-Rank Adaptation) là một cách để giảm kích thước của các tham số trong mô hình, bằng cách áp dụng một số ma trận để giảm kích thước các tham số. LoRA có thể cải thiện độ chính xác của mô hình, nhưng nó ",LoRA (Low-Rank Adaptation) và QLoRA (Quantized LoRA) là phương pháp cải tiến của LoRA để cải thiện hiệu suất của mô hình LLM (Language Model) bằng cách sử dụng các biến số nhỏ hơn. LoRA sử dụng một thuật toán để tạo ra các biến số nhỏ hơn từ một biến số lớn hơn. LoRA có thể cải thiện hiệu suất của m
+"Phân biệt prompt engineering, RAG, và fine-tuning.","Prompt engineering, RAG, và fine-tuning là những công nghệ được sử dụng để cải thiện hiệu quả của mô hình NLP. Prompt engineering là kỹ thuật giúp cải thiện hiệu quả của mô hình bằng cách tối ưu hóa các câu lệnh hoặc prompt. RAG là viết tắt của Retrieval Augmented Generation, một kỹ thuật sử dụng bộ",Prompt engineering is the process of creating prompts for a model to generate responses. RAG is a method for selecting the best answer from a set of answers. Fine-tuning is the process of adjusting a model to perform better on a specific task.
